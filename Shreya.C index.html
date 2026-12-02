@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Personal Data Exposure Monitor</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top"><div class="brand"><span class="mark">◆</span><div><b>PrivacyGuard AI</b><small>Personal Data Exposure Monitor · Student Demo</small></div></div><span class="pill">LOCAL DEMO MODE</span></header>
+<main>
+<section class="hero"><div><p class="eyebrow">YOUR DIGITAL SAFETY, MADE CLEAR</p><h1>Understand your<br><em>privacy exposure.</em></h1><p class="sub">Explore a safe, educational privacy assessment using synthetic sample records. No real accounts are scanned and no information is sent to a server.</p><button id="runAssessment">Run demo assessment</button></div><div class="score-card"><div class="score-ring"><strong id="score">72</strong><span>Privacy score</span></div><p id="scoreLabel">Good · Demo baseline</p><small>Illustrative score only</small></div></section>
+<section class="stats">
+<div class="stat"><span>Demo exposure records</span><b id="exposureCount">0</b><small>From synthetic CSV</small></div>
+<div class="stat"><span>High-risk permissions</span><b id="permissionCount">2</b><small>Based on selected toggles</small></div>
+<div class="stat"><span>Assessment status</span><b id="status">Not run</b><small>Local browser calculation</small></div>
+</section>
+<section class="grid">
+<article class="panel"><div class="panel-head"><div><p class="eyebrow">01 / EXPOSURE CHECK</p><h2>Sample exposure lookup</h2></div><span class="icon">⌕</span></div>
+<p class="muted">Choose a fictional demo identity to view matching entries in the bundled sample dataset.</p>
+<label for="demoUser">Demo identity</label><select id="demoUser"><option value="sample_user_07">sample_user_07</option><option value="sample_user_12">sample_user_12</option><option value="sample_user_21">sample_user_21</option><option value="sample_user_33">sample_user_33</option></select>
+<button class="secondary" id="lookup">Check sample records</button><div id="exposureResults" class="results"><p class="muted">No lookup performed yet.</p></div>
+<p class="notice">This is not a live breach search. The records are synthetic and cannot confirm whether a real person was breached.</p></article>
+<article class="panel"><div class="panel-head"><div><p class="eyebrow">02 / PERMISSION REVIEW</p><h2>App permission checker</h2></div><span class="icon">⌑</span></div>
+<p class="muted">Select permissions that a hypothetical app requests. Review whether each is necessary for its purpose.</p>
+<div class="checks">
+<label><input type="checkbox" class="perm" value="Location access" checked> Precise location access</label>
+<label><input type="checkbox" class="perm" value="Contacts access" checked> Contacts access</label>
+<label><input type="checkbox" class="perm" value="Microphone access"> Microphone access</label>
+<label><input type="checkbox" class="perm" value="Camera access"> Camera access</label>
+<label><input type="checkbox" class="perm" value="Background activity"> Background activity</label>
+</div><button class="secondary" id="reviewPermissions">Review selected permissions</button><div id="permissionResults" class="results"><p class="muted">Select permissions and review them.</p></div>
+<p class="notice">The tool does not read device settings. The user manually selects example permissions.</p></article>
+</section>
+<section class="panel"><div class="panel-head"><div><p class="eyebrow">03 / ACTION PLAN</p><h2>Recommended privacy actions</h2></div><span class="icon">✓</span></div>
+<div class="actions" id="actions"><div><b>Use unique passwords</b><p>Use a password manager and avoid reusing passwords across services.</p></div><div><b>Enable multi-factor authentication</b><p>Protect important accounts with an additional sign-in factor.</p></div><div><b>Review app permissions</b><p>Remove access that is not required for an app's core function.</p></div><div><b>Reduce public information</b><p>Review public profiles and remove unnecessary personal details.</p></div></div>
+</section>
+<section class="panel"><p class="eyebrow">04 / HOW THE DEMO WORKS</p><div class="steps"><div><b>1. Input</b><p>Select synthetic identity and sample permissions.</p></div><div><b>2. Analyze</b><p>JavaScript filters local data and applies transparent rules.</p></div><div><b>3. Score</b><p>A rule-based illustrative score is calculated.</p></div><div><b>4. Protect</b><p>Practical privacy recommendations are displayed.</p></div></div></section>
+<footer>Student project prototype · Synthetic data only · Not a cybersecurity audit or live breach-monitoring service.</footer>
+</main><script src="app.js"></script></body></html>
